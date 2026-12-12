@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8bd5ff">
+  <meta name="description" content="Zijian Zhong’s Unity and XR design portfolio. Explore the puzzles, livestock simulations and outdoor interactions I built for three VR games.">
+  <title>Zijian Zhong | XR Design Portfolio</title>
+  <link rel="icon" href="assets/goggles.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M4 20 20 4M6 4h14v14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 14v7h7m4-18h7v7M3 21l7-7m4-4 7-7"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  </svg>
+
+  <main id="home">
+    <div class="hero">
+      <header>
+        <a class="brand" href="#home"><img src="assets/goggles.webp" alt="">Zijian Zhong</a>
+        <nav aria-label="Main">
+          <a href="#projects">Projects</a>
+          <button id="about-button" aria-haspopup="dialog">About</button>
+          <a href="https://github.com/zijianzzzz" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </nav>
+      </header>
+      <div class="intro">
+        <h1>XR Design Portfolio</h1>
+        <p>I’m Zijian, a Unity developer building <span>hands-on</span> VR games and simulations.</p>
+        <a class="action" href="#projects">View projects <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <section class="index" id="projects" aria-labelledby="project-title">
+      <h2 id="project-title" tabindex="-1">Selected projects</h2>
+      <div class="entries">
+        <div>
+          <a class="project" href="#mp1">
+            <div class="cover"><img src="assets/ritual.webp" alt="The red-lit Blood Moon Seal chamber with bats and two levers"></div>
+            <span class="meta">MP1 · VR Escape Room</span>
+            <h3>The Vampire’s Seals <svg aria-hidden="true"><use href="#diagonal"/></svg></h3>
+          </a>
+          <a class="build" href="https://zijian-zhong.itch.io/mp1b-group8" target="_blank" rel="noopener">View on itch.io <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <div>
+          <a class="project" href="#mp2">
+            <div class="cover"><img src="assets/cow.webp" alt="A cow at the fence with a first-visit care prompt"></div>
+            <span class="meta">MP2 · Farming Sim</span>
+            <h3>VR Farm <svg aria-hidden="true"><use href="#diagonal"/></svg></h3>
+          </a>
+          <a class="build" href="https://zijian-zhong.itch.io/mp2c" target="_blank" rel="noopener">View on itch.io <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <div>
+          <a class="project" href="#op">
+            <div class="cover"><img src="assets/garden.webp" alt="Kuri beside the seed shelf and tools on the outdoor farm"></div>
+            <span class="meta">OP · Psychological Horror</span>
+            <h3>FarmSide <svg aria-hidden="true"><use href="#diagonal"/></svg></h3>
+          </a>
+          <a class="build" href="https://brunstud.itch.io/farmside" target="_blank" rel="noopener">View on itch.io <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <main id="case" hidden>
+    <nav aria-label="Project navigation">
+      <a href="#projects"><svg class="back" aria-hidden="true"><use href="#arrow"/></svg> All projects</a>
+      <a id="next-project" href="#mp2">Next project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+    <div class="spread">
+      <section class="gallery" aria-label="Project screenshots" aria-roledescription="carousel">
+        <button class="frame" aria-label="Enlarge screenshot" aria-haspopup="dialog">
+          <img id="shot" alt="">
+          <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
+        </button>
+        <div class="caption-row">
+          <p id="caption" aria-live="polite"></p>
+          <span class="count"></span>
+          <button class="circle" data-step="-1" aria-label="Previous screenshot"><svg class="back" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="circle" data-step="1" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+        <div id="thumbs"></div>
+      </section>
+      <article>
+        <div class="meta"></div>
+        <h1 tabindex="-1"></h1>
+        <p id="premise"></p>
+        <h2>My contribution</h2>
+        <p id="work"></p>
+        <p id="skills"><strong>Skills</strong> <span></span></p>
+        <div class="links">
+          <a class="action" target="_blank" rel="noopener">View on itch.io <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="repo" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <dialog id="viewer" aria-labelledby="full-caption">
+    <button class="circle close" aria-label="Close screenshot" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <img alt="">
+    <div class="caption-row">
+      <p id="full-caption" aria-live="polite"></p>
+      <span class="count"></span>
+      <button class="circle" data-step="-1" aria-label="Previous screenshot"><svg class="back" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button class="circle" data-step="1" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="about" aria-labelledby="about-title">
+    <button class="circle close" aria-label="Close about" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="about-title">About me</h2>
+    <p>I’m Zijian Zhong. I built these three VR projects with teammates in CS 417 at the University of Illinois Urbana-Champaign.</p>
+    <p>What can a player figure out just by moving? In The Vampire’s Seals, stepping sideways reveals a clue. In FarmSide, tilting a scrap of paper does the same thing. I like building interactions that let people try an idea with their own hands.</p>
+    <a class="action" href="https://github.com/zijianzzzz" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+  </dialog>
+</body>
+</html>
